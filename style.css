@@ -23,9 +23,11 @@ header {
 nav {
     background-color: #060E1A;
     height: 30px;
-    text-align: center;
     line-height: 30px;
     margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }
 
 nav > a {
@@ -104,3 +106,27 @@ button#btn-visualizar {
     transition: all 0.4s ease;
 }
 
+div#limite-total {
+    display: flex;
+    gap: 5px;
+}
+
+div#limite-disponivel {
+    display: flex;
+    gap: 5px;
+}
+
+div#valoresfatura {
+    display: flex;
+    gap: 5px;
+}
+
+div#fechamento {
+    display: flex;
+    gap: 5px;
+}
+
+div#vencimento {
+    display: flex;
+    gap: 5px;
+}

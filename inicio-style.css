@@ -30,13 +30,16 @@ nav {
     text-align: center;
     line-height: 30px;
     margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }
 
 nav > a {
     color:#F5F5F5;
     text-decoration: none;
     letter-spacing: 3px;
-    display: block
+
 }
 
 section {
@@ -44,6 +47,7 @@ section {
     color: #060E1A;
     width: 80%;
     margin: auto;
+    padding: 15px;
 }
 
 section > h1 {
@@ -51,6 +55,12 @@ section > h1 {
     text-align: center;
     color: #F5F5F5;
     padding: 15px;
+    margin-bottom: 15px;
+}
+
+section h2 {
+    text-align: justify;
+    margin-bottom: 15px;
 }
 
 div#txt-img {
