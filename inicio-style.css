@@ -1,0 +1,65 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a192fc0;
+    color: #F5F5F5;
+}
+
+header {
+    padding: 25px;
+    min-height: 140px;
+    background-image: linear-gradient(to right, #0A192F, #060E1A);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+img#logo-header {
+    width: 180px;
+}
+
+nav {
+    background-color: #060E1A;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    margin-bottom: 50px;
+}
+
+nav > a {
+    color:#F5F5F5;
+    text-decoration: none;
+    letter-spacing: 3px;
+    display: block
+}
+
+section {
+    background-color: #F5F5F5;
+    color: #060E1A;
+    width: 80%;
+    margin: auto;
+}
+
+section > h1 {
+    background-color: #060E1A;
+    text-align: center;
+    color: #F5F5F5;
+    padding: 15px;
+}
+
+div#txt-img {
+    display: flex;
+    flex-direction: column;
+}
+
+img#logo-leao {
+    width: 140px;
+    align-self: flex-end;
+    opacity: 0.5;
+}
