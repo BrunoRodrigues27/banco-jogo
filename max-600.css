@@ -5,4 +5,14 @@
         width: 100%;
         
     }
+    
+    footer {
+        text-align: center;
+        background-color: #060E1A;
+        padding: 5px;
+        margin-top: 20px;
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+    }
 }

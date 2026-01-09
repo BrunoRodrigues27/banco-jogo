@@ -1,5 +1,5 @@
 // Dados do cartão
-let saldoCartao = 25000
+let saldoCartao = 5600
 let valoresPagar = 3000
 let saldoDisponivel = saldoCartao - valoresPagar
 let diaFechamento = 24

@@ -13,11 +13,14 @@ body {
 
 header {
     padding: 25px;
-    min-height: 140px;
     background-image: linear-gradient(to right, #0A192F, #060E1A);
     display: flex;
     align-items: center;
     gap: 25px;
+}
+
+header img#logo-banco {
+    width: 150px;
 }
 
 nav {
