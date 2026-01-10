@@ -1,0 +1,86 @@
+/* 320px até 375px */
+
+@media screen and (min-width:320px) and (max-width: 374px){
+    body {
+    background-color: #0a192fc0;
+    color: #F5F5F5;
+}
+
+header {
+    padding: 25px;
+    min-height: 140px;
+    background-image: linear-gradient(to right, #0A192F, #060E1A);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+header > h1 {
+    font-size: 1.1em;    
+}
+
+img#logo-header {
+    width: 100px;
+}
+
+nav {
+    background-color: #060E1A;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav > a {
+    color:#F5F5F5;
+    text-decoration: none;
+    letter-spacing: 3px;
+    font-size: 0.8em;
+
+}
+
+section {
+    background-color: #F5F5F5;
+    color: #060E1A;
+    max-width: 80%;
+    margin: auto;
+    padding: 15px;
+}
+
+section > h1 {
+    background-color: #060E1A;
+    text-align: center;
+    color: #F5F5F5;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+section h2 {
+    text-align: justify;
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+div#txt-img {
+    display: flex;
+    flex-direction: column;
+}
+
+img#logo-leao {
+    width: 100px;
+    align-self: flex-end;
+    opacity: 0.5;
+}
+
+footer {
+    text-align: center;
+    background-color: #060E1A;
+    padding: 5px;
+    margin-top: 20px;
+    width: 100%;
+    }
+}

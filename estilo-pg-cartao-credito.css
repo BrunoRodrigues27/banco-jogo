@@ -1,0 +1,154 @@
+@charset "UTF-8";
+
+/* Configuração CSS geral - pg cartão de crédito */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a192fc0;
+    color: #F5F5F5;
+}
+
+header {
+    padding: 25px;
+    background-image: linear-gradient(to right, #0A192F, #060E1A);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+div#textos-header > h1 {
+    font-size: 2.1em;    
+}
+
+div#textos-header > h3 {
+    font-size: 1.7em;    
+}
+
+
+header img#logo-banco {
+    width: 200px;
+}
+
+nav {
+    background-color: #060E1A;
+    height: 30px;
+    line-height: 30px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav > a {
+    color: #F5F5F5;
+    text-decoration: none;
+    letter-spacing: 3px;
+    display: block
+}
+
+img#logo-banco {
+    width: 180px;
+}
+
+div#textos-header > h1 {
+    margin-bottom: 10px;
+}
+
+section#cartao {
+    width: 350px;
+    height: 227px;
+    background-image: url(imagens/GRIFFIN_GLOBAL_BANK_usuario-removebg-preview.png);
+    display: flex;
+    margin: auto;
+    flex-direction: column;
+    justify-content: flex-end;
+    font-size: 1.4em;
+    letter-spacing: 3px;
+    color: white;
+    font-family: bree serif;
+}
+
+div#dados-numero-nome {
+    margin-bottom: 15px;
+    margin-left: 15px;
+}
+
+div#btn-virar {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px;
+    background-image: linear-gradient(to right, #0a192fe3, #060e1aa9);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    letter-spacing: 3px;
+}
+
+section#info {
+    background-color: white;
+    width: 80%;
+    margin: auto;
+    padding: 15px;
+    color: #060E1A;
+}
+
+h2 {
+    text-align: center;
+    background-image: linear-gradient(to right, #0A192F, #060E1A);
+    color: #F5F5F5;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+section#info > h3 {
+    margin-top: 10px;
+}
+
+button#btn-visualizar {
+    margin-top: 15px;
+    padding: 10px;
+    transition: all 0.4s ease;
+}
+
+div#limite-total {
+    display: flex;
+    gap: 5px;
+}
+
+div#limite-disponivel {
+    display: flex;
+    gap: 5px;
+}
+
+div#valoresfatura {
+    display: flex;
+    gap: 5px;
+}
+
+div#fechamento {
+    display: flex;
+    gap: 5px;
+}
+
+div#vencimento {
+    display: flex;
+    gap: 5px;
+}
+
+footer {
+    text-align: center;
+    background-color: #060E1A;
+    padding: 5px;
+    margin-top: 20px;
+    width: 100%;
+    }

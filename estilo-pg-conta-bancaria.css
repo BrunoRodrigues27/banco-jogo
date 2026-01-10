@@ -1,0 +1,99 @@
+@charset "UTF-8";
+
+/* Configuração CSS geral - pg cartão de crédito */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a192fc0;
+    color: #F5F5F5;
+}
+
+header {
+    padding: 25px;
+    background-image: linear-gradient(to right, #0A192F, #060E1A);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+div#textos-header > h1 {
+    font-size: 2.1em;    
+}
+
+div#textos-header > h3 {
+    font-size: 1.7em;    
+}
+
+
+header img#logo-banco {
+    width: 200px;
+}
+
+nav {
+    background-color: #060E1A;
+    height: 30px;
+    line-height: 30px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav > a {
+    color: #F5F5F5;
+    text-decoration: none;
+    letter-spacing: 3px;
+    display: block
+}
+
+img#logo-banco {
+    width: 180px;
+}
+
+div#textos-header > h1 {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px;
+    background-image: linear-gradient(to right, #0a192fe3, #060e1aa9);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+section#info {
+    background-color: white;
+    width: 80%;
+    margin: auto;
+    padding: 15px;
+    color: #060E1A;
+}
+
+h2 {
+    text-align: center;
+    background-image: linear-gradient(to right, #0A192F, #060E1A);
+    color: #F5F5F5;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+div#saldos {
+    display: flex;
+}
+
+
+footer {
+    text-align: center;
+    background-color: #060E1A;
+    padding: 5px;
+    margin-top: 20px;
+    width: 100%;
+    }
