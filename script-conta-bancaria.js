@@ -39,4 +39,23 @@ function cliqueDepositar() {
     atualizarSaldo()
 }
 
+let pagarConta = document.getElementById('pagar-conta')
+pagarConta.addEventListener('click', cliquePagarConta)
+
+function cliquePagarConta() {
+    let valorConta = prompt('Valor da conta R$:')
+    let valorPagamento = parseFloat(valorConta)
+
+    if (isNaN(valorPagamento) || valorPagamento <= 0) {
+        alert('Valor inválido')
+        return
+    }
+
+    saldoConta -= valorPagamento
+
+    localStorage.setItem('saldoConta', saldoConta)
+    atualizarSaldo()
+}
+
+
 
